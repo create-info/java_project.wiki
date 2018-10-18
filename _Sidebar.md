@@ -1,1 +1,1 @@
-# image-dairy sql脚本
+image-dairy sql脚本
