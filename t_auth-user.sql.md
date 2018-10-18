@@ -1,4 +1,4 @@
-CREATE TABLE `t_auth_user` (
+`CREATE TABLE `t_auth_user` (
   `id` int(11) NOT NULL AUTO_INCREMENT,
   `realname` varchar(50) NOT NULL DEFAULT '' COMMENT '登录用户名',
   `username` varchar(50) NOT NULL DEFAULT '' COMMENT '真实姓名',
@@ -30,5 +30,5 @@ CREATE TABLE `t_auth_user` (
   `del` tinyint(1) NOT NULL DEFAULT '0',
   PRIMARY KEY (`id`),
   UNIQUE KEY `T_AUTH_USER_USERNAME_UNIQUE` (`username`)
-) ENGINE=InnoDB AUTO_INCREMENT=28 DEFAULT CHARSET=utf8 COMMENT='用户表';
+) ENGINE=InnoDB AUTO_INCREMENT=28 DEFAULT CHARSET=utf8 COMMENT='用户表';`
 
